@@ -1,5 +1,7 @@
 # Droneski
 
+Moved to https://github.com/imjasonh/playground/tree/main/droneski
+
 This is a browser-based game where you control a FPV drone following an Olympic downhill skier through a course.
 
 Use W to accelerate, S to brake, A to turn left, D to turn right. Tab mutes the drone's sound.
